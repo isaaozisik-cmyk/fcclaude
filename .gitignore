@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+runtime_settings.json
+scanner_runtime_settings.json
+paper_trade_ledger.json
+scanner_state_snapshot.json
+*.log
+.cloudflared_quick_home/
+.localtunnel/
